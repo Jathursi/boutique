@@ -1,0 +1,97 @@
+/* Responsive */
+/* ------------------------------- Topbar -------------------------------  */
+@media (max-width: 480px) {
+    
+    .topbar-container {
+        padding: 14px 5%;
+    }
+    .logo-text {
+        font-size: 20px;
+    }
+
+    /* Footer */
+    .footer {
+        height: auto;
+        bottom: 0;
+        left: 0;
+        padding-top: 0;
+    }
+    .footer-top {
+        display: none;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    .footer-links {
+        order: 2;
+    }
+    .copyright {
+        order: 1;
+    }
+
+    /* Login Modal */
+    .login-modal {
+        padding: 1.5rem;
+        margin: 1rem;
+    }
+
+    .login-modal__title {
+        font-size: 1.5rem;
+    }
+
+    .login-modal__submit {
+        padding: 0.75rem;
+        font-size: 0.95rem;
+    }
+
+    .content{
+        padding: 5px;
+    }
+    /* Add */
+    .features, .hero{
+        display: none;
+    }
+    .home-page{
+        padding: 0;
+        margin-top: 60px;
+        /* height: auto; */
+    }
+    .main-layout {
+        padding: 0;
+        grid-template-columns: 1fr;
+        height: auto;
+        /* gap: 1.5rem; */
+        gap: 10px;
+    }
+    .ad-section,
+    .categories-section {
+        height: 250px;
+    }
+
+    .ad-overlay h3 {
+        font-size: 1.3rem;
+    }
+    .categories-section{
+        background: none;
+        border: none;
+        padding: 10px;
+        margin: 0;
+    }
+    .category-list{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin: 0 -5px -10px;
+        /* background: rgba(255, 255, 255, 0.05); */
+        /* border: 1px solid rgba(0, 229, 255, 0.2); */
+    }
+    .category-item{
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(0, 229, 255, 0.2);
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+}
